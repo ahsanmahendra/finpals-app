@@ -1,0 +1,2 @@
+# finpals-app
+Aplikasi Finpals
